@@ -1,0 +1,9 @@
+com.DefaultCompany.ProgTP4Mazzone.launcher-pngs-0 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\generated\res\pngs\release
+com.DefaultCompany.ProgTP4Mazzone.launcher-resValues-1 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\generated\res\resValues\release
+com.DefaultCompany.ProgTP4Mazzone.launcher-rs-2 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\generated\res\rs\release
+com.DefaultCompany.ProgTP4Mazzone.launcher-mergeReleaseResources-3 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\intermediates\incremental\release\mergeReleaseResources\merged.dir
+com.DefaultCompany.ProgTP4Mazzone.launcher-mergeReleaseResources-4 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\intermediates\incremental\release\mergeReleaseResources\stripped.dir
+com.DefaultCompany.ProgTP4Mazzone.launcher-merged_res-5 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\build\intermediates\merged_res\release
+com.DefaultCompany.ProgTP4Mazzone.launcher-main-6 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\main\res
+com.DefaultCompany.ProgTP4Mazzone.launcher-release-7 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\launcher\src\release\res
+com.DefaultCompany.ProgTP4Mazzone.launcher-packaged_res-8 D:\Unity\ProgTP4Mazzone\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\build\intermediates\packaged_res\release
